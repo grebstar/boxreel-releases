@@ -1,0 +1,110 @@
+
+  <style>
+    .looks { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px 22px; border-top: 2px solid var(--paper); padding-top: 28px; }
+    .looks figure { margin: 0; display: grid; gap: 10px; }
+    .looks img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; border: 1px solid var(--rule-2); border-radius: 10px; background: var(--ink-2); }
+    .looks figcaption { font-size: 15px; color: var(--dim); }
+    .looks figcaption b { color: var(--paper); margin-right: 6px; }
+    .offer-price { font-family: var(--f-display); font-weight: 800; font-size: clamp(44px, 7vw, 84px); line-height: 1; margin: 0; color: var(--gold-hi); }
+    .offer-price small { font-size: .32em; color: var(--dim); font-weight: 500; margin-left: 10px; }
+    .offer p { max-width: 42em; color: var(--dim); }
+    @media (max-width: 900px) { .looks { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .looks { grid-template-columns: 1fr; } }
+  </style>
+  <section class="proj" aria-labelledby="p-title">
+    <a class="back" href="/#board">← All ventures</a>
+    <p class="eyebrow"><span class="dot"></span>AI HQ Studio · Founding clients · Wheaton and the western suburbs</p>
+    <h1 id="p-title">AI HQ Studio</h1>
+    <p class="lede">A small team of AI assistants for your business, and one screen to run them from. Every morning they draft your follow-up emails, review requests, social posts and weekly report. You look them over and hit send. We set it all up inside your own Claude account.</p>
+    <div class="proj-cta">
+      <a class="btn btn-gold" href="mailto:cory.grebe@gmail.com?subject=AI%20HQ%20for%20my%20business">Book a 20-minute call <span aria-hidden="true">→</span></a>
+      <a class="btn btn-line" href="#try">Try the live demo <span aria-hidden="true">↓</span></a>
+    </div>
+
+    <div class="window" id="try">
+      <div class="window-bar">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="url">grebstar.com/hq/demo</span>
+        <a href="/hq/demo/" target="_blank" rel="noopener"><span class="open-label">Open full screen </span>↗</a>
+      </div>
+      <iframe src="/hq/demo/" title="Sample AI HQ for a made-up painting company, live demo" loading="lazy"></iframe>
+    </div>
+    <p class="window-note">A made-up painting company with sample data. Switch looks at the top, tap an agent, press a button in Needs your OK, spin the 3D views. Nothing in the demo is sent anywhere.</p>
+  </section>
+
+  <section class="work" aria-labelledby="l-title">
+    <div class="sec-head">
+      <p class="label">Six looks</p>
+      <h2 id="l-title">Same agents, same to-do list. Pick the one you like looking at.</h2>
+    </div>
+    <div class="looks">
+      <figure><img src="/hq/img/pixel.jpg" width="1200" height="750" loading="lazy" alt="Pixel look: an 8-bit office floor with one room per department and each agent at a desk"><figcaption><b>Pixel</b>An 8-bit office floor, one room per department.</figcaption></figure>
+      <figure><img src="/hq/img/3d-floor.jpg" width="1200" height="750" loading="lazy" alt="3D Floor look: the office floor in 3D with named agents at their desks"><figcaption><b>3D Floor</b>Every agent at a named desk with a status light. Spin it and zoom in.</figcaption></figure>
+      <figure><img src="/hq/img/skyline.jpg" width="1200" height="750" loading="lazy" alt="Skyline look: each department is a lit tower, each agent one floor"><figcaption><b>Skyline</b>Each department is a tower, each agent a lit floor. Beacons show what needs you.</figcaption></figure>
+      <figure><img src="/hq/img/console.jpg" width="1200" height="750" loading="lazy" alt="Console look: clean cards grouped by department"><figcaption><b>Console</b>Clean cards grouped by department.</figcaption></figure>
+      <figure><img src="/hq/img/hive.jpg" width="1200" height="750" loading="lazy" alt="Hive look: a light page with one hexagon per agent"><figcaption><b>Hive</b>Light and bright, one hexagon per agent.</figcaption></figure>
+      <figure><img src="/hq/img/broadcast.jpg" width="1200" height="750" loading="lazy" alt="Broadcast look: sports-TV standings with a ticker of what is waiting"><figcaption><b>Broadcast</b>Sports-TV standings with a ticker of what's waiting on you.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="work" aria-labelledby="w-title">
+    <div class="sec-head">
+      <p class="label">How it works</p>
+      <h2 id="w-title">Your busywork drafted every morning. You stay in charge.</h2>
+    </div>
+    <div class="studios">
+      <article class="studio">
+        <p class="sym">SETUP</p>
+        <h3>What's in the setup</h3>
+        <ul>
+          <li><b>Discovery call</b>An hour on where your week actually goes.</li>
+          <li><b>Your HQ</b>One page that shows every agent, what it did today, and a to-do list with a link on every task.</li>
+          <li><b>Up to 4 agents</b>Running every morning, with an afternoon refresh if it helps.</li>
+          <li><b>Training</b>30 minutes on reading your HQ and asking for changes.</li>
+          <li><b>30 days of support</b>Fixes within two business days if anything breaks.</li>
+        </ul>
+      </article>
+      <article class="studio">
+        <p class="sym">AGENTS</p>
+        <h3>Pick up to four</h3>
+        <ul>
+          <li><b>Lead follow-up</b>Drafts a reply to every new lead and flags anything urgent.</li>
+          <li><b>Review requests</b>Thank-you and review emails after every finished job.</li>
+          <li><b>Social posts</b>A week of posts in your voice, ready to approve.</li>
+          <li><b>Weekly report</b>A Monday summary of leads, jobs and open items.</li>
+          <li><b>Lead research</b>A weekly list of prospects with their contact pages.</li>
+          <li><b>Next-day brief</b>Who's coming in tomorrow and what they need.</li>
+        </ul>
+      </article>
+      <article class="studio">
+        <p class="sym">YOU</p>
+        <h3>You stay in charge</h3>
+        <ul>
+          <li><b>Drafts only</b>Nothing goes to a customer until you hit send.</li>
+          <li><b>Your accounts</b>You sign in yourself. We never hold your passwords.</li>
+          <li><b>You own it</b>Everything we build stays yours, even if you stop working with us.</li>
+          <li><b>Your tools</b>You pay for your own Claude plan directly. No markup.</li>
+        </ul>
+      </article>
+      <article class="studio">
+        <p class="sym">US</p>
+        <h3>We run on one</h3>
+        <p>GrebStar runs its own businesses from an AI HQ: the sites, the studios and the outreach all report into one screen. The six looks above are the same ones we use every day. Building one for your business is the same work, sized to you.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="work offer" aria-labelledby="o-title">
+    <div class="sec-head">
+      <p class="label">Founding clients</p>
+      <h2 id="o-title">Three spots for local businesses.</h2>
+    </div>
+    <p class="offer-price">$499<small>founding price · standard setup $1,000</small></p>
+    <p>The first three local businesses get the full setup for $499. In return we ask for a short testimonial, a case study with your real numbers, and introductions to two other owners. After 30 days you keep everything; an optional monthly care plan covers changes and new agents.</p>
+    <div class="proj-cta">
+      <a class="btn btn-gold" href="mailto:cory.grebe@gmail.com?subject=Founding%20spot%3A%20AI%20HQ">Ask about a founding spot <span aria-hidden="true">→</span></a>
+      <a class="btn btn-line" href="#try">Try the demo again <span aria-hidden="true">↑</span></a>
+    </div>
+  </section>
+
+  <div style="height:120px"></div>
