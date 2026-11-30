@@ -457,6 +457,7 @@ function resetThree() {
 }
 function applyMode() {
   document.body.classList.toggle("lt", light);
+  document.documentElement.style.background = getComputedStyle(document.body).getPropertyValue("--bg");
   document.querySelectorAll("#mode [data-m]").forEach(b => b.setAttribute("aria-pressed", String((b.dataset.m === "light") === light)));
 }
 $("mode").addEventListener("click", e => { const b = e.target.closest("[data-m]"); if (!b || (b.dataset.m === "light") === light) return;
