@@ -260,7 +260,7 @@ ORDER.forEach(lane => { const R = ROOMS[lane]; agents.filter(a => a.lane === lan
     renderer.setPixelRatio(Math.min(2, devicePixelRatio)); renderer.shadowMap.enabled = true; renderer.shadowMap.type = T.PCFSoftShadowMap;
     host.prepend(renderer.domElement);
     const K = C3(), scene = new T.Scene(); scene.background = new T.Color(K.bg); scene.fog = new T.Fog(K.bg, 90, 170);
-    const camera = new T.PerspectiveCamera(34, 1, 0.1, 400); camera.position.set(0, 52, 58);
+    const camera = new T.PerspectiveCamera(34, 1, 0.1, 400); camera.position.set(0, 60, 70);
     const controls = new T.OrbitControls(camera, renderer.domElement);
     controls.enableDamping = true; controls.target.set(0, 0, 0); controls.maxPolarAngle = Math.PI * 0.45; controls.minDistance = 18; controls.maxDistance = 120;
     controls.autoRotate = !reduce; controls.autoRotateSpeed = 0.3; controls.addEventListener("start", () => { controls.autoRotate = false; });
