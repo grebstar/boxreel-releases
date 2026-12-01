@@ -1,0 +1,126 @@
+{
+ "version": 1,
+ "updated": "2026-12-01",
+ "tracks": [
+  {
+   "file": "BoxReel - Banner Night (epic, 90 bpm).m4a",
+   "bytes": 2175906,
+   "sha256": "f8ff6b4bb5dcc026c7907d4cbb2972c8daf280be584cffe34fe614717b2815a0",
+   "name": "Banner Night",
+   "style": "epic",
+   "bpm": 90,
+   "drop_sec": 21.3,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Blacktop (boom bap, 92 bpm).m4a",
+   "bytes": 2200532,
+   "sha256": "7c122a6e98de5759dc4789640aae2d724ac2c3c4f12da53fe272f38c4c6e96e9",
+   "name": "Blacktop",
+   "style": "boom bap",
+   "bpm": 92,
+   "drop_sec": 5.2,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Breakaway (drum and bass, 172 bpm).m4a",
+   "bytes": 2458340,
+   "sha256": "069853c1f1154237b8f7c6499aac5a279e48f458aefec3bcdd3f39a8b8a69409",
+   "name": "Breakaway",
+   "style": "drum and bass",
+   "bpm": 172,
+   "drop_sec": 22.3,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Film Room (lo-fi, 80 bpm).m4a",
+   "bytes": 2073249,
+   "sha256": "56f2fb32b6f460f5eed77a366ea56cb7c179d2e8947466d3cd51cbeb980cb7af",
+   "name": "Film Room",
+   "style": "lo-fi",
+   "bpm": 80,
+   "drop_sec": 6.0,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Fourth Quarter (trap, 140 bpm).m4a",
+   "bytes": 1811100,
+   "sha256": "c5a1bda296976697b3c34d04d92c4e4b98f63d2e7c0073a7b856686866a47865",
+   "name": "Fourth Quarter",
+   "style": "trap",
+   "bpm": 140,
+   "drop_sec": 13.7,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Gridiron (rock, 140 bpm).m4a",
+   "bytes": 2071529,
+   "sha256": "0e9e829dceb66a7adb5ecdb6163cc48ca70bbf4ffacc00f73e4c230cbb4db80b",
+   "name": "Gridiron",
+   "style": "rock",
+   "bpm": 140,
+   "drop_sec": 6.9,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Hometown (country stomp, 100 bpm).m4a",
+   "bytes": 2228770,
+   "sha256": "3f8b2a785e4f5d4d92ff1031cedca77e635c331634fe71cdfa75b90c64ca3e7b",
+   "name": "Hometown",
+   "style": "country stomp",
+   "bpm": 100,
+   "drop_sec": 9.6,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Hype Drop (EDM, 128 bpm).m4a",
+   "bytes": 2200422,
+   "sha256": "35be78b7f24d3ee6ffc4c00e05b59b87c7bb737176d58efb687406c44866510c",
+   "name": "Hype Drop",
+   "style": "EDM",
+   "bpm": 128,
+   "drop_sec": 30.0,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Neon Court (synthwave, 108 bpm).m4a",
+   "bytes": 2338485,
+   "sha256": "330890ad8a36178af46f6f3b49135315dcc1c3a8e385bb9af465269969132d8a",
+   "name": "Neon Court",
+   "style": "synthwave",
+   "bpm": 108,
+   "drop_sec": 17.8,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Pregame (house, 124 bpm).m4a",
+   "bytes": 2393782,
+   "sha256": "3dd1004719b40d775a052ce224cc0aece2a4362ea37b4fac4069465ba0db8a49",
+   "name": "Pregame",
+   "style": "house",
+   "bpm": 124,
+   "drop_sec": 23.2,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Two-Minute Drill (drumline, 120 bpm).m4a",
+   "bytes": 2183445,
+   "sha256": "919c012ba1d184a03544fc5702ff11494cd4e64c3b4b17d49b6b0acb4a96025c",
+   "name": "Two-Minute Drill",
+   "style": "drumline",
+   "bpm": 120,
+   "drop_sec": 8.0,
+   "pack": "BoxReel set 2"
+  },
+  {
+   "file": "BoxReel - Victory Lap (funk pop, 116 bpm).m4a",
+   "bytes": 2217292,
+   "sha256": "6b54a81ce6961ee33b984ae1b5992edba34f4f0f9a904abfca9d26ebb9a63a0f",
+   "name": "Victory Lap",
+   "style": "funk pop",
+   "bpm": 116,
+   "drop_sec": 8.3,
+   "pack": "BoxReel set 2"
+  }
+ ]
+}
